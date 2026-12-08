@@ -83,12 +83,7 @@ See LICENSES/STABLE_SIGNATURE_LICENSE.txt.
 
 ## 6. License status
 
-The original Stable Signature license remains applicable to
-the included third-party components.
-
-No separate license for the WFM-DiffMark-authored code has
-been assigned in this package. Authors should specify an
-appropriate license before granting broader reuse rights.
+The original code developed for WFM-DiffMark has not been assigned a separate open-source license. Making this repository publicly available does not, by itself, grant permission to copy, modify, distribute, or commercially use the original WFM-DiffMark code. Any broader permissions for use or redistribution must be explicitly granted by the relevant copyright holder(s).
 
 ## 7. Reproducibility
 
